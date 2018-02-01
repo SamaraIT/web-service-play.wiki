@@ -18,4 +18,5 @@ configurations.all {
 
 ## swagger
 http://www.baeldung.com/swagger-2-documentation-for-spring-rest-api  
-https://springframework.guru/spring-boot-restful-api-documentation-with-swagger-2/  
+https://springframework.guru/spring-boot-restful-api-documentation-with-swagger-2/ 
+management.context-path=/management-ui   
