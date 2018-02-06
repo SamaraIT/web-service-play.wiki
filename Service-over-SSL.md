@@ -1,10 +1,10 @@
 # CXF Security
-https://glenmazza.net/blog/entry/ssl-for-web-services
+https://glenmazza.net/blog/entry/ssl-for-web-services  
 https://glenmazza.net/blog/entry/cxf-usernametoken-profile
 
 # Spring Boot HTTPS
-https://www.thomasvitale.com/https-spring-boot-ssl-certificate/
-http://www.baeldung.com/x-509-authentication-in-spring-security
+https://www.thomasvitale.com/https-spring-boot-ssl-certificate/  
+http://www.baeldung.com/x-509-authentication-in-spring-security  
 https://malalanayake.wordpress.com/2017/01/28/ssl-configuration-on-spring-boot-application-with-self-signed-certificate/
 
 ## SSL certificate/keystore
