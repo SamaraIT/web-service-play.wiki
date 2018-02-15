@@ -6,3 +6,6 @@ https://www.credera.com/blog/technology-insights/open-source-technology-insights
 put 
 `@EnableAspectJAutoProxy(proxyTargetClass=true)`
 on main class
+
+## verify transaction behaviour
+logging.level.org.springframework.transaction.interceptor=TRACE
